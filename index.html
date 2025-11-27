@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>food</title>
+    <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+ <!-- menu -->
+ <div class="wrapper">
+    <label for="show">
+        <div></div>
+        <div></div>
+        <div></div>
+    </label>
+    <input type="radio" name="menu" id="show">
+    <input type="radio" name="menu" id="close">
+    <header>
+        <label for="close">&times;</label>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">خانه</a>
+                </li>
+                <li>
+                    <a href="#">تصاویر</a>
+                </li>
+                <li>
+                    <a href="#">محصولات</a>
+                </li>
+                <li>
+                    <a href="#">درباره ما</a>
+                </li>
+                <li>
+                    <a href="#">تماس با ما</a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+ </div>
+ <!-- end menu -->
+    <!-- slider -->
+<div class="slider">
+    <div class="swiper dalslider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="./images/im9.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im10.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im6.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im7" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im5.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im4.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im3.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im2.jpg" alt="im10"></div>
+          <div class="swiper-slide"><img src="./images/im1.jpg" alt="im10"></div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    
+      </div>
+</div>
+    <!-- end slider -->
+    <!-- products -->
+    <div class="products">
+       
+    </div>
+    <!-- end products -->
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".dalslider", {
+          spaceBetween: 0,
+          centeredSlides: true,
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+      
+          navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+          },
+        });
+      </script>
+<script>
+
+    const fakeFoods = [
+        {
+          id: 1,
+          title: "همبرگر دوبل ویژه",
+          description: "دو لایه گوشت گرم، پنیر چدار و نان کنجدی تازه",
+          image: "https://filfilworld.com/content/uploads/images/Burger.jpg", // <-- عکس اضافه شد
+          category: "برگر",
+          price: 265000,
+          rating: { rate: 4.8, count: 175 }
+        },
+        {
+          id: 2,
+          title: "پیتزا پپرونی کلاسیک",
+          description: "پیتزای نازک با سس سیر و پپرونی تند ایتالیایی",
+          image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4TgxgiG6IstaM1WoOJCkvwJwNMSagyq7mQg&s", 
+          category: "پیتزا",
+          price: 340000,
+          rating: { rate: 4.9, count: 230 }
+        },
+        {
+          id: 3,
+          title: "هات‌داگ اسپشیال",
+          description: "هات‌داگ دودی با سس خردل عسلی و سیب‌زمینی خلالی",
+          image: "https://golpafood.ir//public/uploads/1581948331-h-250-7.jpg", 
+          category: "هات‌داگ",
+          price: 185000,
+          rating: { rate: 4.4, count: 90 }
+        },
+        {
+          id: 4,
+          title: "سیب‌زمینی با پنیر چدار",
+          description: "سیب‌زمینی سرخ‌کرده ترد با لایه‌ای از پنیر آب‌شده",
+          image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGt69JiA4-s5mvdJxwE5lU80c_G43UOzcY1w&s",
+          category: "پیش‌غذا",
+          price: 125000,
+          rating: { rate: 4.7, count: 115 }
+        },
+        {
+          id: 5,
+          title: "مرغ سوخاری اسپایسی",
+          description: "سه تکه مرغ تند با ادویه جنوبی و سس سیر مخصوص",
+          image: "https://static.cdn.asset.aparat.com/avt/28217621-7706-b__5938.jpg", 
+          category: "مرغ سوخاری",
+          price: 215000,
+          rating: { rate: 4.6, count: 140 }
+        },
+        {
+          id: 6,
+          title: "بال مرغ آمریکایی",
+          description: "بال مرغ کرانچی با سس هانی باربیکیو",
+          image: "https://mag.fidilio.com/wp-content/uploads/2024/05/a0deb9f6da97f12b616f964a4e0b74c3.jpg", 
+          category: "خوراک",
+          price: 165000,
+          rating: { rate: 4.5, count: 82 }
+        },
+        {
+          id: 7,
+          title: "ساندویچ فیله استریپس",
+          description: "فیله مرغ ترد، کاهو، سس تارتار و نان نرم تست‌شده",
+          image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhzjFarXiLqJoX6QxFXoSUH6zLkc_rkmYJyg&s", 
+          category: "ساندویچ",
+          price: 195000,
+          rating: { rate: 4.7, count: 98 }
+        },
+        {
+          id: 8,
+          title: "سالاد سزار",
+          description: "مرغ گریل‌شده، سس سزار خانگی و پنیر پارمزان تازه",
+          image: "https://noktechi.ir/wp-content/uploads/2021/08/salad-sezar.jpg", 
+          category: "سالاد",
+          price: 135000,
+          rating: { rate: 4.3, count: 70 }
+        },
+        {
+          id: 9,
+          title: "پیتزا قارچ و گوشت",
+          description: "پیتزای پرملات با پنیر کش‌دار و تکه‌های گوشت گوساله",
+          image: "https://ashmazi.com/wp-content/uploads/2020/10/PIZA.jpg", // 
+          category: "پیتزا",
+          price: 355000,
+          rating: { rate: 4.8, count: 260 }
+        },
+        {
+          id: 10,
+          title: "نوشابه کوکاکولا ۳۳۰ml",
+          description: "نوشابه اصلی کلاسیک با طعم ماندگار",
+          image: "https://www.martestan.com/upload/product/1705849419-71tTYGmAMGL.jpg", 
+          category: "نوشیدنی",
+          price: 25000,
+          rating: { rate: 4.5, count: 320 }
+        }
+      ];
+    
+ 
+      const productsHTML = fakeFoods.map(food => `
+        <div class="product">
+          <div class="title">${food.title}</div>
+          <div class="images">
+            <img src="${food.image}" alt="${food.title}"> <!-- ساختار اصلی شما -->
+          </div>
+          <div class="description">${food.description}</div>
+          <div class="category">${food.category}</div>
+          <div class="price">${food.price.toLocaleString()} تومان</div>
+          <div class="rating">
+            <div class="rate">⭐ ${food.rating.rate}</div>
+            <div class="count">(${food.rating.count} نظر)</div>
+          </div>
+          <button class="btn">سفارش</button>
+        </div>
+      `).join("");
+    
+
+      document.querySelector(".products").innerHTML = productsHTML;
+
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+
+    fetchData();
+</script>
+
+    
+</body>
+</html>
